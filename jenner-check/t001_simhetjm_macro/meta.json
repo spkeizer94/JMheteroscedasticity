@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_simhetjm_macro",
+  "source_file": "simHetJM.sas",
+  "source_blob_sha": "167e354511974ea2faa9c814e8785ad12a17a9d7",
+  "source_commit": "9a5bb4a2e677abef9eb9ad6f10f027e66617d8cb",
+  "notes": "Calls the repo's %simHetJM macro directly (joint longitudinal/survival Monte Carlo simulation for the Framingham Heart Study application) with a small parameter set (nsim=3,n=5,t=4). All data is generated in-script by PROC IML RNG calls, no external data. Two pre-existing script defects fixed for the bundle: IML REPEAT() calls with only 2 of the required 3 arguments, and CREATE...FROM using the undocumented bracket option 'c=' instead of the documented COLNAME=. Also added a PROC SORT before the MERGE...BY that the original omits (real SAS requires BY-sorted input for MERGE BY)."
+}
