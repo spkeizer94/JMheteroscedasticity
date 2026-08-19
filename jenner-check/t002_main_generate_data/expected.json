@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-19T11:15:09Z",
+  "_captured_run_id": "r_27897d53dafe47bd8029310619a3ea0b",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC SORT statement used.",
+    "NOTE: Wrote survival (100 rows, 29 columns).",
+    "NOTE: Wrote analysis (100 rows, 10 columns).",
+    "NOTE: PROC EXPORT data=work.Simdata outfile=./simulated_data.csv",
+    "NOTE: Wrote analysis_last (12 rows, 10 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

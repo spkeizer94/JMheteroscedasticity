@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_main_generate_data",
+  "source_file": "main_generate_data.SAS",
+  "source_blob_sha": "30936f6cafaab1d69970213845258b7c0ff4b150",
+  "source_commit": "9a5bb4a2e677abef9eb9ad6f10f027e66617d8cb",
+  "notes": "Adapted from main_generate_data.SAS, the caller script that runs %simHetJM then computes the percentage of patients who ever received treatment (PROC EXPORT to CSV, then a BY-group LAST. pass to get one row per patient, then PROC MEANS). The macro body (from simHetJM.sas) is inlined since the original loads it via a machine-local sasautos path. Hardcoded Windows paths (sasautos=, libname, proc export outfile=) replaced with a self-contained inline macro + relative output path. Same two pre-existing script defects fixed as in t001 (IML REPEAT missing arg, CREATE...FROM 'c=' vs COLNAME=) plus the missing PROC SORT before MERGE...BY. The original's second 'proc means ... var zij;' was replaced with 'var time2;' because zij does not survive the macro's own KEEP statement into the analysis dataset - a pre-existing gap in the repo unrelated to Jenner."
+}

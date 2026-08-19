@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-19T11:15:09Z",
+  "_captured_run_id": "r_31ab33a01adb4bb89c374d6c7f98e900",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote longitudinal (60 rows, 23 columns).",
+    "NOTE: PROC SORT statement used.",
+    "NOTE: Wrote survival (60 rows, 29 columns).",
+    "NOTE: Wrote analysis (60 rows, 10 columns).",
+    "NOTE: PROC PRINT completed: 10 observations printed, 10 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
